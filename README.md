@@ -1,4 +1,4 @@
-# DeeploveNotes Dashboard
+# Deeplove Dashboard
 
 A self-contained social media analytics dashboard for tracking content performance across **X (Twitter)**, **TikTok**, and **Reddit**.
 
